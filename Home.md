@@ -4,7 +4,7 @@ Crowdsourced, real-time **nether-highway conditions** — holes, lava, obsidian 
 cobwebs, unbuilt gaps, campers — for 2b2t and other anarchy servers.
 
 Reports are produced by AquariusProxy/ZenithProxy plugins and a standalone Fabric client mod,
-gated behind a [tiered trust model](Trust-Tiers-and-Account-Linking) (vouched / maintainer /
+gated behind a [tiered trust model](Trust-Tiers-and-Account-Linking) (maintainer / vouched /
 verified / anonymous), and consumed through a **public map** — no login, no token to view. See
 the [repo README](https://github.com/aquariusnetwork9/Aquarius-Road-Department#readme) for the
 full pitch and current status.

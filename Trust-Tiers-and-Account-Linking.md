@@ -14,13 +14,16 @@ connect at all; a player who links their own account gets that exact same guaran
 
 ## The tiers, from a player's perspective
 
-- **Tier A — vouched.** Trusted producers (the project's own fleet bots, or anyone a maintainer
-  chooses to vouch for) publish immediately, no corroboration needed.
-- **Tier M — maintainer.** Highway-clearing groups can mark any obstruction cleared, not just
-  ones they reported. New hazard reports from a Tier M holder still need normal corroboration —
-  "I fixed it, it's clear now" is a claim the whole community can fact-check within minutes just
-  by traveling the road, so it's safe to extend broadly; "there's a new hazard here" is harder to
-  verify quickly, so that stays gated at the normal tier.
+Lowest to highest trust: **C → B → A → M**.
+
+- **Tier M — maintainer/inspector (highest).** Highway crews who do the physical repair work.
+  Everything they report goes live directly: a new hazard, a fix of someone else's report, and —
+  the whole point of the role — their own find-it → fix-it → clear-it cycle. An inspector who
+  spots a clog, digs it out, and marks it cleared is trusted end to end.
+- **Tier A — vouched reporter.** Trusted producers (the project's own fleet bots, or anyone a
+  maintainer chooses to vouch for). New hazard reports go live immediately. Marking a hazard
+  *resolved* takes additional confirmation, though — spotting a problem while passing through is
+  easy to trust; "it's fine now" is a stronger claim that others still weigh in on.
 - **Tier B — verified.** Log into the site with Discord and link at least one Minecraft account
   you own (see below). Needs a handful of other verified people to agree before a report goes
   live.
@@ -48,9 +51,9 @@ identity rather than multiple.
 
 Marking an existing hazard as resolved needs more agreement than reporting a new one —
 clearing and raising a hazard are deliberately treated differently, so a single account can't
-both create a false alarm and immediately "resolve" it. Tier A/M can clear unilaterally, same as
-they publish unilaterally, since a fix claim is fast and cheap for the whole community to
-fact-check just by traveling the road.
+both create a false alarm and immediately "resolve" it. Tier M is the exception: the repair
+crews' fix claims go live directly, since "it's clear now" from the people who physically do the
+clearing is fast and cheap for the whole community to fact-check just by traveling the road.
 
 ## Moderators
 

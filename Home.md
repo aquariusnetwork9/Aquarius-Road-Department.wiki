@@ -30,6 +30,21 @@ socket address is used and those headers are ignored. IPv6 addresses are buckete
 Configurable via `--trusted-proxy` / `ARD_TRUSTED_PROXIES` (see README.md) for deployments where
 the reverse proxy runs on a separate host. 203 tests green.
 
+## Moderator quash + suspend-retract (2026-07-21)
+
+Two new moderator-scoped actions, both server-scoped like everything else `moderator`/`admin`
+already covers:
+
+- **`POST /moderation/quash`** — removes one specific published condition (`road`, `seg`,
+  `along`, `cond`) outright, logged to the moderation queue (`kind: "quash"`) for the same audit
+  trail a reopen flag already gets.
+- **Suspending a Tier B identity now also retracts its past corroborations** — every currently
+  active condition it contributed a source to on that server is re-evaluated immediately (the
+  source is removed) rather than lingering until `TTL`. `POST /identity/<server>/<id>/suspend`'s
+  response gained a `retracted` count.
+
+217 tests green (up from 203).
+
 ## Downloads (2026-07-20)
 
 Each producer publishes its own independently-versioned jar (no single "project version") as a

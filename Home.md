@@ -75,7 +75,10 @@ alt-tabbing to the map. Shipped at MC 1.21.4 and ported forward through 1.21.5 �
 runtime-tested on a live server**.
 
 `discord-bot/` ("Highway Bot") provisions and maintains a themed Discord community server for
-2b2t/6b6t and handles `/link <code>` account linking.
+2b2t/6b6t, handles `/link <code>` account linking, and runs a live Dispatch Center — a hazard
+queue with claim/complete buttons, a per-server radar feed of every report, and Survey/Road Crew
+contribution leaderboards. See [Highway Bot & Leaderboards](Highway-Bot-and-Leaderboards) for the
+full rundown.
 
 ## Repo layout
 
@@ -94,6 +97,8 @@ client's unstable internal addon API.
 
 - [Trust Tiers & Account Linking](Trust-Tiers-and-Account-Linking) — Tier A/M/B/C and Discord +
   MC-UID linking, from a user's perspective
+- [Highway Bot & Leaderboards](Highway-Bot-and-Leaderboards) — Dispatch Center, the radar feed,
+  and the Survey/Road Crew contribution ladders
 
 For anything not covered here, the source of truth is the repo itself, particularly `README.md`
 and `PROTOCOL.md`.

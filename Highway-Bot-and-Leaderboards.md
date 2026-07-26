@@ -10,6 +10,15 @@ recognition for contributors.
 logged into Minecraft, which is what proves the account is yours. Linking grants Highway Worker
 on that server and unlocks its channels.
 
+Linked but missing the role? A background sync re-checks every few minutes and backfills it —
+covers linking through [the website](https://map.aquariusconnect.org/link.html) instead of
+`/link` (the website mints your Tier B token but doesn't touch Discord itself), or any other case
+where the grant didn't take at the time. No need to re-link; it catches up on its own.
+
+**🌐 Interstate Trucker** — a cosmetic grand-prize role for anyone verified (linked, not
+suspended) on *every* server ARD covers at once — right now, both 2b2t and 6b6t Highway Worker
+together. Same self-healing background sync as above grants it automatically; no command needed.
+
 ## 🛰️ Dispatch Center
 
 Four channel groups, all under one category:

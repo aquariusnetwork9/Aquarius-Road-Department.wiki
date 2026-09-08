@@ -74,6 +74,11 @@ alt-tabbing to the map. Shipped at MC 1.21.4 and ported forward through 1.21.5 �
 → 1.21.11 as Mojang's own versions moved. Builds clean locally and via CI; **not yet
 runtime-tested on a live server**.
 
+**🆕 Live local hazard alert + addon API.** Detection of your *own* obstruction now fires
+instantly, on-screen, with zero network round-trip — and is exposed as a plain Fabric event any
+other mod (a Meteor addon, an optional Baritone auto-avoid) can hook into directly. See
+[Local Hazard Alert & the Addon API](Local-Hazard-Alert-and-Addon-API) for the full rundown.
+
 `discord-bot/` ("Highway Bot") provisions and maintains a themed Discord community server for
 2b2t/6b6t, handles `/link <code>` account linking, and runs a live Dispatch Center — a hazard
 queue with claim/complete buttons, a per-server radar feed of every report, and Survey/Road Crew
@@ -99,6 +104,8 @@ client's unstable internal addon API.
   MC-UID linking, from a user's perspective
 - [Highway Bot & Leaderboards](Highway-Bot-and-Leaderboards) — Dispatch Center, the radar feed,
   and the Survey/Road Crew contribution ladders
+- [Local Hazard Alert & the Addon API](Local-Hazard-Alert-and-Addon-API) — the live, zero-latency
+  local HUD alert, the public event API for other mods, and the optional Baritone auto-avoid
 
 For anything not covered here, the source of truth is the repo itself, particularly `README.md`
 and `PROTOCOL.md`.

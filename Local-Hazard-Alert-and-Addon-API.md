@@ -67,14 +67,16 @@ standalone mod rather than a Meteor addon in the first place). Baritone's presen
 reflection the first time it's needed; if it's missing, or its API doesn't match what's expected,
 auto-avoid just logs once and stays off for the session — never a crash.
 
-**Honest caveat, checked against Baritone's own releases:** as of writing, Baritone's newest build
-targets Minecraft 1.21.11, and there isn't one for 1.21.10 (this mod's current target) yet. So
-until either side's version catches up to the other, this feature has nothing to talk to — it's
-real, built, and ready, not vaporware, just not exercisable today. No action needed on your end;
-it'll simply start working the day the versions line up.
+**Checked against Baritone's own releases, not assumed:** Baritone's newest build targets
+Minecraft 1.21.11 and, at the time this feature shipped, had no 1.21.10 build — so `client-fabric`
+hopped its own target from 1.21.10 to 1.21.11 specifically so this feature would have something to
+talk to. If you're running a 1.21.10 build of `client-fabric` (or Baritone moves again), the
+feature is still there and still harmless — it just stays inert until an actual Baritone install
+is detected.
 
 ## Status
 
-Shipped in `client-fabric` alongside the existing report submission and hazard-ahead HUD; built
-and CI-verified the same way every other feature in this mod is, **not yet run against a live
-2b2t/6b6t session** — same standing caveat as everything else here until that happens.
+Shipped across every currently-published `client-fabric` release (1.21.4/1.21.5/1.21.8/1.21.10/
+1.21.11 — see [Home](Home#downloads)), built and CI-verified the same way every other feature in
+this mod is, **not yet run against a live 2b2t/6b6t session** — same standing caveat as everything
+else here until that happens.
